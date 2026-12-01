@@ -36,6 +36,7 @@ This section includes general websites for transgender individuals. If the langu
 - [For Trans People](https://actionfortranshealth.org.uk/resources/for-trans-people/) - Collection of resources to support trans health and rights.
 - [Trans Media Watch - Timeline](https://transmediawatch.org/a-trans-timeline) - A timeline detailing significant media events related to transgender issues.
 - [QueerMap](https://map.qiekub.org/) - Map helping LGBTQ+ people find resources and safe spaces.
+- [Tgirlmap](https://tgirlmap.com/) - Free map of trans-friendly bars, cabarets, trans club nights and drag shows worldwide.
 
 ## Communities
 
