@@ -85,7 +85,6 @@ This section shows awesome resources for helping individuals with DIY HRT.
   - [Transmasc](https://diyhrt.wiki/transmasc) - Guide for transmasculine individuals.
 - [The DIY HRT Directory 2.0](https://diyhrt.info/) - A safer use guide on how to perform DIY Hormone Replacement Therapy.
 - [DIY transgender hormone therapy](https://en.wikipedia.org/wiki/DIY_transgender_hormone_therapy) - Overview of DIY hormone therapy.
-- [HRTCafe.net](https://hrtcafe.net) - Community for those exploring DIY HRT.
 - [hrt.coffee](https://hrt.coffee) - DIY HRT information and discussion platform.
 - [MtFHRT@groups.io](https://groups.io/g/MTFHRT) - Mailing list for MtF HRT discussions.
 - [Transfeminine Science](https://transfemscience.org) - Scientific resource on transfeminine hormone therapy.
